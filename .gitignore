@@ -1,0 +1,29 @@
+# Environment & secrets
+.env
+.env.*
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# Local database, vector store & uploaded files
+storage/study_app.db
+storage/chroma_db/
+storage/uploads/
+
+# Demo recording, logs & OS/IDE artifacts
+demo_recording.webm
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
