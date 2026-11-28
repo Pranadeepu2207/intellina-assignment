@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/api/(.*)",
-      "destination": "https://gapfinder-api.onrender.com/api/$1"
+      "destination": "https://intellina-assignment.onrender.com/api/$1"
     }
   ]
 }
